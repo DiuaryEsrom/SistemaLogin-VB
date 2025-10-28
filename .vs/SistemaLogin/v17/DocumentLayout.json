@@ -1,0 +1,289 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\gerenciadorusuarios.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:gerenciadorusuarios.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\scripts\\createdatabase.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:scripts\\createdatabase.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\databasehelper.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:databasehelper.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|SistemaLogin||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|c:\\users\\diuar\\source\\repos\\sistemalogin\\usuario.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:usuario.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmadmin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:frmadmin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmadmin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:frmadmin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmadmin.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:frmadmin.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmlogin.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:frmlogin.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmprincipal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:frmprincipal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmprincipal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:frmprincipal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmprincipal.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:frmprincipal.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|C:\\Users\\diuar\\source\\repos\\SistemaLogin\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|c:\\users\\diuar\\source\\repos\\sistemalogin\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|8998e48e-b89a-4034-b66e-353d8c1fdc2e"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|c:\\users\\diuar\\source\\repos\\sistemalogin\\scripts\\createdatabase.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{2D345C05-C526-4ACD-97AC-2B6493E01238}|SistemaLogin.vbproj|solutionrelative:scripts\\createdatabase.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmAdmin.vb",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmAdmin.vb",
+              "RelativeDocumentMoniker": "frmAdmin.vb",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmAdmin.vb",
+              "RelativeToolTip": "frmAdmin.vb",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAQwGEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-27T23:56:56.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GerenciadorUsuarios.vb",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\GerenciadorUsuarios.vb",
+              "RelativeDocumentMoniker": "GerenciadorUsuarios.vb",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\GerenciadorUsuarios.vb",
+              "RelativeToolTip": "GerenciadorUsuarios.vb",
+              "ViewState": "AgIAAAoBAAAAAAAAAAAQwAwBAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-27T23:37:29.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DatabaseHelper.vb",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\DatabaseHelper.vb",
+              "RelativeDocumentMoniker": "DatabaseHelper.vb",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\DatabaseHelper.vb",
+              "RelativeToolTip": "DatabaseHelper.vb",
+              "ViewState": "AgIAACUAAAAAAAAAAAAswEEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-27T23:36:06.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuario.vb",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\Usuario.vb",
+              "RelativeDocumentMoniker": "Usuario.vb",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\Usuario.vb",
+              "RelativeToolTip": "Usuario.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-27T23:35:13.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-27T23:33:53.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SistemaLogin",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\SistemaLogin.vbproj",
+              "RelativeDocumentMoniker": "SistemaLogin.vbproj",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\SistemaLogin.vbproj",
+              "RelativeToolTip": "SistemaLogin.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-28T00:11:42.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmAdmin.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmAdmin.Designer.vb",
+              "RelativeDocumentMoniker": "frmAdmin.Designer.vb",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmAdmin.Designer.vb",
+              "RelativeToolTip": "frmAdmin.Designer.vb",
+              "ViewState": "AgIAALkAAAAAAAAAAAAQwNYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-27T23:56:21.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmLogin.vb",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmLogin.vb",
+              "RelativeDocumentMoniker": "frmLogin.vb",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmLogin.vb",
+              "RelativeToolTip": "frmLogin.vb",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-27T23:41:59.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmLogin.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmLogin.vb",
+              "RelativeDocumentMoniker": "frmLogin.vb",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmLogin.vb [Design]",
+              "RelativeToolTip": "frmLogin.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-27T23:38:44.526Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateDatabase.sql ",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\Scripts\\CreateDatabase.sql",
+              "RelativeDocumentMoniker": "Scripts\\CreateDatabase.sql",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\Scripts\\CreateDatabase.sql",
+              "RelativeToolTip": "Scripts\\CreateDatabase.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-28T00:10:10.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmAdmin.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmAdmin.vb",
+              "RelativeDocumentMoniker": "frmAdmin.vb",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmAdmin.vb [Design]",
+              "RelativeToolTip": "frmAdmin.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-27T23:56:08.053Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmLogin.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmLogin.Designer.vb",
+              "RelativeDocumentMoniker": "frmLogin.Designer.vb",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmLogin.Designer.vb",
+              "RelativeToolTip": "frmLogin.Designer.vb",
+              "ViewState": "AgIAANIAAAAAAAAAAAAQwPAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-27T23:47:38.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmPrincipal.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmPrincipal.vb",
+              "RelativeDocumentMoniker": "frmPrincipal.vb",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmPrincipal.vb [Design]",
+              "RelativeToolTip": "frmPrincipal.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-27T23:53:03.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmPrincipal.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmPrincipal.Designer.vb",
+              "RelativeDocumentMoniker": "frmPrincipal.Designer.vb",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmPrincipal.Designer.vb",
+              "RelativeToolTip": "frmPrincipal.Designer.vb",
+              "ViewState": "AgIAALIAAAAAAAAAAAAswM4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-27T23:53:19.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmPrincipal.vb",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmPrincipal.vb",
+              "RelativeDocumentMoniker": "frmPrincipal.vb",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\frmPrincipal.vb",
+              "RelativeToolTip": "frmPrincipal.vb",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-27T23:55:00.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\packages.config",
+              "RelativeDocumentMoniker": "packages.config",
+              "ToolTip": "C:\\Users\\diuar\\source\\repos\\SistemaLogin\\packages.config",
+              "RelativeToolTip": "packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-28T00:12:02.007Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
